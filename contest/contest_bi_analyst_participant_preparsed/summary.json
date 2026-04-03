@@ -1,0 +1,26 @@
+{
+  "bundle_name": "contest_bi_analyst_participant_preparsed",
+  "variant": "preparsed_module_a",
+  "archive": "out/contest_bi_analyst_participant_preparsed.zip",
+  "files_total": 15,
+  "directories": [
+    "base_tables",
+    "db",
+    "docs",
+    "stg_tables"
+  ],
+  "html_included": false,
+  "base_tables": {
+    "base_events.csv": 676,
+    "base_regions.csv": 205,
+    "base_fact_results.csv": 11790,
+    "base_news_text.csv": 672,
+    "base_competency_text_full.csv": 318,
+    "ref_stage_type.csv": 4
+  },
+  "stg_tables": {
+    "stg_competency_html.csv": 318,
+    "stg_competency_event_link.csv": 289,
+    "stg_fact_results_enriched.csv": 11790
+  }
+}

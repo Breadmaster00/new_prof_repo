@@ -1,0 +1,42 @@
+:root{
+  --bg:#f4f1ea;
+  --paper:#fffdf9;
+  --ink:#1f2428;
+  --muted:#5b646c;
+  --line:#d8d1c4;
+  --accent:#1c5d7c;
+  --accent-soft:#ddebf2;
+  --accent-2:#8e4a1f;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Tahoma,sans-serif;background:linear-gradient(180deg,#fbf9f4 0%,#efe8dd 100%);color:var(--ink)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.layout{min-height:100vh}
+.hero{background:linear-gradient(135deg,#153847 0%,#25495a 55%,#6f3a1a 100%);color:#fff}
+.hero-inner,.content{max-width:1160px;margin:0 auto;padding:24px 20px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.subtitle{max-width:820px;color:#d9e7ee}
+.topnav{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px}
+.topnav a{color:#fff;font-weight:600}
+.content{padding-top:22px;padding-bottom:40px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 10px 24px rgba(26,36,40,.04);margin-bottom:18px}
+.panel h2{margin:0 0 12px}
+.muted{color:var(--muted)}
+.hero-grid,.meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.hero-stat,.metric{padding:12px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08)}
+.metric{border-color:var(--line);background:#fcfaf6}
+.hero-stat .k,.metric dt{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:inherit;opacity:.82;margin:0 0 6px}
+.hero-stat .v,.metric dd{margin:0;font-size:22px;font-weight:700}
+.metric dd{font-size:17px;color:var(--ink)}
+.data-table{width:100%;border-collapse:collapse;background:#fff}
+.data-table th,.data-table td{padding:10px 12px;border-bottom:1px solid #ece5da;text-align:left;vertical-align:top}
+.data-table th{background:#edf4f7;font-size:14px}
+.rich-text p{margin:0 0 10px;line-height:1.55}
+.text-block{padding:14px;border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px}
+.text-block h3{margin:0 0 10px}
+.list-clean{margin:0;padding-left:18px}
+.list-clean li{margin:0 0 8px}
+.note-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.code{font-family:"Consolas","Courier New",monospace}
+@media (max-width:720px){.content,.hero-inner{padding-left:14px;padding-right:14px}.data-table{display:block;overflow:auto}}

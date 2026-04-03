@@ -1,0 +1,5 @@
+stage_type_code,stage_type_name,stage_group,sort_order
+stage_interregional,Итоговый (межрегиональный),Основной этап,10
+stage_final,Финал,Финал,20
+stage_selection,Отборочные,Отборочный этап,30
+stage_unknown,Не указан,Не определено,99

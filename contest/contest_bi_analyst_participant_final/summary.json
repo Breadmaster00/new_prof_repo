@@ -1,0 +1,26 @@
+{
+  "bundle_name": "contest_bi_analyst_participant_final",
+  "variant": "final_participant",
+  "archive": "out/contest_bi_analyst_participant_final.zip",
+  "files_total": 334,
+  "directories": [
+    "base_tables",
+    "db",
+    "docs",
+    "module_a_html"
+  ],
+  "html_included": true,
+  "base_tables": {
+    "base_events.csv": 676,
+    "base_regions.csv": 205,
+    "base_fact_results.csv": 11790,
+    "base_news_text.csv": 672,
+    "base_competency_text_full.csv": 318,
+    "ref_stage_type.csv": 4
+  },
+  "html_scope": {
+    "files_total": 321,
+    "competency_pages": 318,
+    "registry_present": true
+  }
+}

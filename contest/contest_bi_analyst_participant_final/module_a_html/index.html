@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Минимальный HTML-слой для модуля A</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="layout">
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Contest Bundle for BI Analyst</p>
+        <h1>Минимальный HTML-слой для модуля A</h1>
+        <p class="subtitle">Небольшой и стабильный HTML-фрагмент, предназначенный только для локального парсинга и последующего join с базовыми CSV/XLSX-таблицами.</p>
+        <nav class="topnav">
+          <a href="index.html">Главная</a>
+          <a href="competencies/registry.html">Реестр компетенций</a>
+        </nav>
+      </div>
+    </header>
+    <main class="content">
+      
+<section class="panel">
+  <p>Это стартовый HTML-слой модуля A. Он намеренно маленький и не является вторым источником истины. Все основные данные для аналитики уже выданы в `base_tables/` как базовые CSV/XLSX-таблицы.</p>
+  <div class="hero-grid">
+    <div class="hero-stat"><div class="k">Компетенции</div><div class="v">318</div></div>
+    <div class="hero-stat"><div class="k">События в CSV</div><div class="v">676</div></div>
+    <div class="hero-stat"><div class="k">Регионы в CSV</div><div class="v">205</div></div>
+    <div class="hero-stat"><div class="k">Факты результатов</div><div class="v">11790</div></div>
+    <div class="hero-stat"><div class="k">News-тексты</div><div class="v">672</div></div>
+    <div class="hero-stat"><div class="k">HTML-страницы</div><div class="v">320</div></div>
+  </div>
+</section>
+<section class="panel">
+  <h2>Задача модуля A</h2>
+  <ul class="list-clean">
+    <li>Распарсить только `module_a_html/competencies/registry.html` и карточки `module_a_html/competencies/*.html`.</li>
+    <li>Извлечь `comp_id`, название, категорию, регион-лидер, короткое описание, статус, комментарий и ссылки на события.</li>
+    <li>Нормализовать ключи и связать HTML с таблицами из `base_tables/`.</li>
+    <li>Построить минимум три таблицы: справочник компетенций из HTML, связи `компетенция–событие`, обогащённый факт результатов.</li>
+  </ul>
+</section>
+<section class="panel">
+  <h2>Старт</h2>
+  <p><a href="competencies/registry.html">Открыть реестр компетенций</a></p>
+</section>
+
+    </main>
+  </div>
+</body>
+</html>

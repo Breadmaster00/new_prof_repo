@@ -1,0 +1,8 @@
+load_order,layer,source_path,target_table,file_format,mandatory,description
+10,raw,base_tables/base_events.csv,raw_base_events,csv,yes,Справочник событий
+20,raw,base_tables/base_regions.csv,raw_base_regions,csv,yes,Справочник регионов
+30,raw,base_tables/base_fact_results.csv,raw_base_fact_results,csv,yes,Факт результатов
+40,raw,base_tables/base_news_text.csv,raw_base_news_text,csv,yes,News-тексты по событиям
+50,raw,base_tables/base_competency_text_full.csv,raw_base_competency_text_full,csv,yes,Полный текстовый слой компетенций
+60,raw,base_tables/ref_stage_type.csv,raw_ref_stage_type,csv,yes,Справочник этапов
+70,stg,module_a_html/*,stg_competency_html + stg_competency_event_link + stg_fact_results_enriched,html,yes,Результат локального парсинга HTML модуля A
